@@ -1,12 +1,5 @@
 [
   {
-    "week_start": "2026-08-03",
-    "opp_arr": 973000,
-    "meetings_count": 18,
-    "new_signup_count": 95,
-    "cumulative_arr": 21618312
-  },
-  {
     "week_start": "2026-08-10",
     "opp_arr": 781000,
     "meetings_count": 22,
@@ -108,7 +101,14 @@
     "week_start": "2026-11-16",
     "opp_arr": 350000,
     "meetings_count": 4,
-    "new_signup_count": 111,
+    "new_signup_count": 115,
+    "cumulative_arr": 23610627
+  },
+  {
+    "week_start": "2026-11-23",
+    "opp_arr": 0,
+    "meetings_count": 0,
+    "new_signup_count": 90,
     "cumulative_arr": 23610627
   }
 ]
