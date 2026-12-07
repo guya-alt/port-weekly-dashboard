@@ -1,114 +1,114 @@
 [
   {
-    "week_start": "2026-08-10",
-    "opp_arr": 781000,
-    "meetings_count": 22,
-    "new_signup_count": 79,
-    "cumulative_arr": 21612192
-  },
-  {
     "week_start": "2026-08-17",
     "opp_arr": 1117000,
-    "meetings_count": 25,
+    "meetings_count": 24,
     "new_signup_count": 159,
-    "cumulative_arr": 21612192
+    "cumulative_arr": 21460992
   },
   {
     "week_start": "2026-08-24",
-    "opp_arr": 822000,
-    "meetings_count": 23,
+    "opp_arr": 862000,
+    "meetings_count": 22,
     "new_signup_count": 96,
-    "cumulative_arr": 21714817
+    "cumulative_arr": 21563617
   },
   {
     "week_start": "2026-08-31",
-    "opp_arr": 1123000,
+    "opp_arr": 1074170,
     "meetings_count": 26,
     "new_signup_count": 115,
-    "cumulative_arr": 21818457
+    "cumulative_arr": 21667257
   },
   {
     "week_start": "2026-09-07",
     "opp_arr": 337988.5,
     "meetings_count": 25,
     "new_signup_count": 87,
-    "cumulative_arr": 21856457
+    "cumulative_arr": 21705257
   },
   {
     "week_start": "2026-09-14",
-    "opp_arr": 1470000,
+    "opp_arr": 1445000,
     "meetings_count": 24,
     "new_signup_count": 98,
-    "cumulative_arr": 21856457
+    "cumulative_arr": 21705257
   },
   {
     "week_start": "2026-09-21",
     "opp_arr": 412000,
     "meetings_count": 22,
     "new_signup_count": 101,
-    "cumulative_arr": 21866457
+    "cumulative_arr": 21715257
   },
   {
     "week_start": "2026-09-28",
     "opp_arr": 436400,
     "meetings_count": 40,
     "new_signup_count": 102,
-    "cumulative_arr": 22858489
+    "cumulative_arr": 22707289
   },
   {
     "week_start": "2026-10-05",
     "opp_arr": 871600,
-    "meetings_count": 34,
+    "meetings_count": 33,
     "new_signup_count": 94,
-    "cumulative_arr": 23105889
+    "cumulative_arr": 22954689
   },
   {
     "week_start": "2026-10-12",
     "opp_arr": 974000,
-    "meetings_count": 38,
+    "meetings_count": 37,
     "new_signup_count": 93,
-    "cumulative_arr": 23191209
+    "cumulative_arr": 23040009
   },
   {
     "week_start": "2026-10-19",
     "opp_arr": 292000,
     "meetings_count": 30,
     "new_signup_count": 162,
-    "cumulative_arr": 23212659
+    "cumulative_arr": 23061459
   },
   {
     "week_start": "2026-10-26",
     "opp_arr": 977000,
-    "meetings_count": 75,
+    "meetings_count": 73,
     "new_signup_count": 140,
-    "cumulative_arr": 23498339
+    "cumulative_arr": 23347139
   },
   {
     "week_start": "2026-11-02",
-    "opp_arr": 1595000,
-    "meetings_count": 43,
+    "opp_arr": 1645000,
+    "meetings_count": 41,
     "new_signup_count": 148,
-    "cumulative_arr": 23522639
+    "cumulative_arr": 23371439
   },
   {
     "week_start": "2026-11-09",
-    "opp_arr": 720000,
-    "meetings_count": 82,
+    "opp_arr": 420000,
+    "meetings_count": 80,
     "new_signup_count": 110,
-    "cumulative_arr": 23610627
+    "cumulative_arr": 23459427
   },
   {
     "week_start": "2026-11-16",
-    "opp_arr": 350000,
-    "meetings_count": 4,
+    "opp_arr": 1513000,
+    "meetings_count": 27,
     "new_signup_count": 115,
-    "cumulative_arr": 23610627
+    "cumulative_arr": 23469427
   },
   {
     "week_start": "2026-11-23",
-    "opp_arr": 0,
-    "meetings_count": 0,
-    "new_signup_count": 90,
-    "cumulative_arr": 23610627
+    "opp_arr": 522100,
+    "meetings_count": 39,
+    "new_signup_count": 84,
+    "cumulative_arr": 23561845
+  },
+  {
+    "week_start": "2026-11-30",
+    "opp_arr": 605000,
+    "meetings_count": 25,
+    "new_signup_count": 81,
+    "cumulative_arr": 23725865
   }
 ]
